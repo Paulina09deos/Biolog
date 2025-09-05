@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Organelos Celulares y Realidad Aumentada - Educación en Biología</title>
+
+    <!-- Tailwind (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Iconos y fuentes -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="styles.css" />
+  <link type="text/css" rel="stylesheet" href="css/style.css"/>
+</head>
+  <body class="bg-gray-50 text-gray-800">
+    <header class="bg-green-700 text-white shadow-md">
+      <div
+        class="container mx-auto px-6 py-4 flex flex-col md:flex-row items-center justify-between"
+      >
+        <div class="flex items-center space-x-3">
+          <img
+            src="https://static.vecteezy.com/system/resources/previews/005/922/008/non_2x/biology-chalk-white-icon-on-dark-background-stydying-of-various-life-processes-organisms-environments-cell-with-dna-structure-biology-classes-isolated-chalkboard-illustration-on-black-vector.jpg"
+            width="50"
+            height="50"
+            alt="Logo de biología con un microscopio verde y hojas"
+            class="w-12 h-12"
+          />
+          <h1 class="text-2xl font-bold">Biología Interactiva</h1>
+        </div>
+
+        <nav class="mt-4 md:mt-0">
+          <ul class="flex flex-col md:flex-row md:space-x-8 text-lg font-semibold">
+            <li><a class="nav-link" href="#introduccion">Introducción</a></li>
+            <li><a class="nav-link" href="#organelos">Organelos Celulares</a></li>
+            <li><a class="nav-link" href="#realidad-aumentada">Realidad Aumentada</a></li>
+            <li><a class="nav-link" href="#recursos">Recursos</a></li>
+            <li><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-10 space-y-20">
+      <!-- Introducción -->
+      <section
+        id="introduccion"
+        class="bg-white rounded-lg shadow-lg p-8 flex flex-col md:flex-row items-center gap-8"
+      >
+        <img
+          src="https://i.ibb.co/sp0BrvYY/20250807-1233-Estudiantes-y-C-lulas-Hologr-ficas-simple-compose-01k22schgmejqt3s2eye7ceb79.png"
+          width="600"
+          height="400"
+          alt="Ilustración científica colorida de organelos celulares en una célula, sin personas, con fondo claro"
+          class="rounded-lg shadow-lg w-full md:w-1/2 h-64 object-cover"
+        />
+        <div class="md:w-1/2 text-center md:text-left">
+          <h2 class="text-3xl font-extrabold text-green-800 mb-4">
+            Bienvenidos a la Realidad Aumentada en Biología
+          </h2>
+          <p class="text-lg leading-relaxed">
+            ¡Hola estudiantes! En este sitio aprenderemos sobre los organelos celulares y cómo la realidad aumentada puede transformar tu experiencia de aprendizaje, haciendo que conceptos complejos sean fáciles y divertidos de entender. Prepárate para explorar la biología de una manera innovadora e interactiva.
+          </p>
+        </div>
+      </section>
+
+      <!-- Organelos Celulares -->
+      <section id="organelos" class="bg-white rounded-lg shadow-lg p-8">
+        <h2 class="text-3xl font-extrabold text-green-800 mb-6 text-center">
+          Organelos Celulares
+        </h2>
+        <p class="text-lg leading-relaxed mb-8 text-center max-w-3xl mx-auto">
+          Los organelos celulares son estructuras especializadas dentro de las células que realizan funciones específicas esenciales para la vida celular. A continuación, exploraremos los principales organelos y sus características.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Núcleo -->
+          <article class="bg-green-50 rounded-lg p-6 shadow hover:shadow-lg transition">
+            <img
+              src="https://www.lifeder.com/wp-content/uploads/2018/05/nucleo-ilustracion-celula-1024x576.jpg"
+              width="400"
+              height="250"
+              alt="Ilustración detallada del núcleo celular con cromatina y nucleolo en colores vivos"
+              class="rounded mb-4 w-full h-48 object-cover"
+            />
+            <h3 class="text-xl font-semibold text-green-900 mb-2">Núcleo</h3>
+            <p>
+              El núcleo es el centro de control de la célula, donde se almacena el ADN y se regulan las actividades celulares.
+            </p>
+          </article>
+
+          <!-- Mitocondria -->
+          <article class="bg-green-50 rounded-lg p-6 shadow hover:shadow-lg transition">
+            <img
+              src="https://concepto.de/wp-content/uploads/2018/08/mitocondria-min-e1534259993756-800x400.jpg"
+              width="400"
+              height="250"
+              alt="Imagen microscópica de una mitocondria con crestas internas en tonos anaranjados y rojos"
+              class="rounded mb-4 w-full h-48 object-cover"
+            />
+            <h3 class="text-xl font-semibold text-green-900 mb-2">Mitocondria</h3>
+            <p>
+              La mitocondria es la central energética de la célula, donde se produce la energía en forma de ATP mediante la respiración celular.
+            </p>
+          </article>
+
+          <!-- Ribosomas -->
+          <article class="bg-green-50 rounded-lg p-6 shadow hover:shadow-lg transition">
+            <img
+              src="https://dr282zn36sxxg.cloudfront.net/datastreams/f-d%3Ab4fe12ed628c107b9154815c6f77b1812deafb969e9b35e3149310ea%2BIMAGE_TINY%2BIMAGE_TINY.1"
+              width="400"
+              height="250"
+              alt="Representación gráfica de ribosomas adheridos al retículo endoplasmático rugoso en azul y gris"
+              class="rounded mb-4 w-full h-48 object-cover"
+            />
+            <h3 class="text-xl font-semibold text-green-900 mb-2">Ribosomas</h3>
+            <p>
+              Los ribosomas son los responsables de la síntesis de proteínas, ensamblando aminoácidos según la información genética.
+            </p>
+          </article>
+
+          <!-- Retículo Endoplasmático -->
+          <article class="bg-green-50 rounded-lg p-6 shadow hover:shadow-lg transition">
+            <img
+              src="https://thumbs.dreamstime.com/b/ret%C3%ADculo-endoplasm%C3%A1tico-aislado-en-el-fondo-negro-celular-biol%C3%B3gico-de-reticulum-d-renderizado-252923446.jpg"
+              width="400"
+              height="250"
+              alt="Ilustración del retículo endoplasmático rugoso y liso con ribosomas en la superficie rugosa"
+              class="rounded mb-4 w-full h-48 object-cover"
+            />
+            <h3 class="text-xl font-semibold text-green-900 mb-2">Retículo Endoplasmático</h3>
+            <p>
+              El retículo endoplasmático rugoso participa en la síntesis de proteínas, mientras que el liso está involucrado en la producción de lípidos y detoxificación.
+            </p>
+          </article>
+
+          <!-- Aparato de Golgi -->
+          <article class="bg-green-50 rounded-lg p-6 shadow hover:shadow-lg transition">
+            <img
+              src="https://media.sketchfab.com/models/846ed4dfa64a497888f38fddc851f3ae/thumbnails/3b127219a6454f5bb972aa0f401cb14d/1920x1080.jpeg"
+              width="400"
+              height="250"
+              alt="Dibujo esquemático del aparato de Golgi con vesículas en colores verdes y amarillos"
+              class="rounded mb-4 w-full h-48 object-cover"
+            />
+            <h3 class="text-xl font-semibold text-green-900 mb-2">Aparato de Golgi</h3>
+            <p>
+              El aparato de Golgi modifica, clasifica y empaqueta proteínas y lípidos para su transporte dentro o fuera de la célula.
+            </p>
+          </article>
+
+          <!-- Lisosomas -->
+          <article class="bg-green-50 rounded-lg p-6 shadow hover:shadow-lg transition">
+            <img
+              src="https://cdn0.ecologiaverde.com/es/posts/6/5/7/caracteristicas_de_los_lisosomas_3756_1_600.jpg"
+              width="400"
+              height="250"
+              alt="Imagen conceptual de lisosomas con enzimas digestivas en colores morados y lilas"
+              class="rounded mb-4 w-full h-48 object-cover"
+            />
+            <h3 class="text-xl font-semibold text-green-900 mb-2">Lisosomas</h3>
+            <p>
+              Los lisosomas contienen enzimas que degradan materiales de desecho y organelos dañados para mantener la célula limpia.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Realidad Aumentada -->
+      <section id="realidad-aumentada" class="bg-white rounded-lg shadow-lg p-8">
+        <h2 class="text-3xl font-extrabold text-green-800 mb-6 text-center">
+          Realidad Aumentada en Biología
+        </h2>
+        <p class="text-lg leading-relaxed mb-8 text-center max-w-3xl mx-auto">
+          La realidad aumentada (RA) es una tecnología que permite superponer elementos digitales en el mundo real, facilitando el aprendizaje interactivo y visual de conceptos complejos como los organelos celulares.
+        </p>
+
+        <div class="flex flex-col md:flex-row items-center justify-center gap-10">
+          <img
+            src="https://p.turbosquid.com/ts-thumb/ZK/DOfpo3/F9/b0771animalcell_airl/jpg/1632738856/600x600/fit_q87/bf99dd8ae400cf7054283d7cf96efaa7f9f7ec37/b0771animalcell_airl.jpg"
+            width="400"
+            height="300"
+            alt="Estudiante usando una tablet con una aplicación de realidad aumentada mostrando organelos celulares en 3D sobre una mesa"
+            class="rounded-lg shadow-lg w-full max-w-md object-cover"
+          />
+          <div class="max-w-xl text-center md:text-left">
+            <h3 class="text-2xl font-semibold text-green-900 mb-4">Explora los organelos en 3D</h3>
+            <p class="mb-4">
+              Con la realidad aumentada, puedes visualizar modelos tridimensionales de organelos celulares, rotarlos, acercarlos y aprender sus funciones de manera interactiva.
+            </p>
+            <a
+              href="https://www.youtube.com/watch?v=Zn6ZGeDo3ec"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block bg-green-700 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-800 transition"
+            >
+              Ver Recursos de RA <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recursos -->
+      <section id="recursos" class="bg-white rounded-lg shadow-lg p-8">
+        <h2 class="text-3xl font-extrabold text-green-800 mb-6 text-center">Recursos Educativos</h2>
+        <p class="text-lg leading-relaxed mb-8 text-center max-w-3xl mx-auto">
+          Aquí encontrarás enlaces y materiales para profundizar en el estudio de los organelos celulares y la realidad aumentada aplicada a la biología.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <article class="bg-green-50 rounded-lg p-6 shadow hover:shadow-lg transition flex flex-col">
+            <img
+              src="https://marketplace.canva.com/EAGh66xxrdI/1/0/1600w/canva-presentaci%C3%B3n-de-biolog%C3%ADa-c%C3%A9lula-eucariota-vs-procariota-organizaci%C3%B3n-y-funcionamiento-de-los-seres-vivos-3d-colorido-3VeiVs8LmVI.jpg"
+              width="400"
+              height="200"
+              alt="Captura de pantalla de un video educativo mostrando animaciones de organelos celulares"
+              class="rounded mb-4 w-full h-40 object-cover"
+            />
+            <h3 class="text-xl font-semibold text-green-900 mb-2">
+              Video Animado: Organelos Celulares
+            </h3>
+            <p class="flex-grow">
+              Un video animado que explica de forma sencilla y visual las funciones de cada organelo dentro de la célula.
+            </p>
+            <a
+              href="https://www.youtube.com/watch?v=pH1GM4wCLDA"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-4 inline-block text-green-700 font-semibold hover:underline"
+            >
+              Ver video <i class="fas fa-external-link-alt ml-1"></i>
+            </a>
+          </article>
+
+          <article class="bg-green-50 rounded-lg p-6 shadow hover:shadow-lg transition flex flex-col">
+            <img
+              src="https://play-lh.googleusercontent.com/pAjspMqUrCW_odqfi7943nvnbT4J8FzY2ZPh7_BURmMD_i9r49TWsYaquN3HoudzvA"
+              width="400"
+              height="200"
+              alt="Pantalla de una aplicación móvil de realidad aumentada mostrando organelos celulares en 3D"
+              class="rounded mb-4 w-full h-40 object-cover"
+            />
+            <h3 class="text-xl font-semibold text-green-900 mb-2">App de Realidad Aumentada</h3>
+            <p class="flex-grow">
+              Descarga esta aplicación para explorar organelos celulares en 3D usando la cámara de tu dispositivo móvil.
+            </p>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.mduse.cellular"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-4 inline-block text-green-700 font-semibold hover:underline"
+            >
+              Descargar app <i class="fas fa-external-link-alt ml-1"></i>
+            </a>
+          </article>
+
+          <article class="bg-green-50 rounded-lg p-6 shadow hover:shadow-lg transition flex flex-col">
+            <img
+              src="https://www.mypaper.es/modules/ph_simpleblog/covers/53.jpg"
+              width="400"
+              height="200"
+              alt="Portada de un PDF con guía de estudio sobre organelos celulares y realidad aumentada"
+              class="rounded mb-4 w-full h-40 object-cover"
+            />
+            <h3 class="text-xl font-semibold text-green-900 mb-2">Guía de Estudio PDF</h3>
+            <p class="flex-grow">
+              Descarga esta guía completa con información detallada y ejercicios para reforzar tus conocimientos.
+            </p>
+            <a
+              href="https://drive.google.com/drive/folders/1b4JJiunY5HAR8wO86D67LmFH_YRI1nrz?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-4 inline-block text-green-700 font-semibold hover:underline"
+            >
+              Descargar PDF <i class="fas fa-external-link-alt ml-1"></i>
+            </a>
+          </article>
+        </div>
+
+        <h3 class="text-2xl font-bold text-green-800 mt-8 mb-4 text-center">Guía de instalación</h3>
+
+        <!-- Contenedor del visor -->
+       <div style="position:relative;padding-top:0;width:900px;height:500px;">
+  <iframe
+    style="position:absolute;border:none;width:100%;height:100%;left:0;top:0;"
+    src="https://online.fliphtml5.com/cxboy/fozj/"
+    seamless="seamless"
+    scrolling="no"
+    frameborder="0"
+    allowtransparency="true"
+    allowfullscreen="true"
+    title="Guía de instalación"
+  ></iframe>
+</div>
+</section>
+
+      <!-- Contacto -->
+      <section id="contacto" class="bg-white rounded-lg shadow-lg p-8 max-w-3xl mx-auto">
+        <h2 class="text-3xl font-extrabold text-green-800 mb-6 text-center">Contacto</h2>
+        <p class="text-center mb-8 text-lg">
+          ¿Tienes preguntas o quieres más información? Contáctanos y con gusto te ayudaremos.
+        </p>
+
+        <form
+          method="POST"
+          action="mailto:contacto@biologiainteractiva.com"
+          enctype="text/plain"
+          class="space-y-6"
+        >
+          <div>
+            <label for="nombre" class="block text-green-900 font-semibold mb-2">Nombre</label>
+            <input
+              id="nombre"
+              name="nombre"
+              type="text"
+              placeholder="Tu nombre completo"
+              required
+              class="w-full border border-green-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-600"
+            />
+          </div>
+
+          <div>
+            <label for="email" class="block text-green-900 font-semibold mb-2"
+              >Correo Electrónico</label
+            >
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="tuemail@ejemplo.com"
+              required
+              class="w-full border border-green-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-600"
+            />
+          </div>
+
+          <div>
+            <label for="mensaje" class="block text-green-900 font-semibold mb-2">Mensaje</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="5"
+              placeholder="Escribe tu mensaje aquí"
+              required
+              class="w-full border border-green-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-600"
+            ></textarea>
+          </div>
+
+          <div class="text-center">
+            <button
+              type="submit"
+              class="bg-green-700 text-white px-8 py-3 rounded-lg font-semibold hover:bg-green-800 transition"
+            >
+              Enviar
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="bg-green-700 text-white py-6 mt-20">
+      <div class="container mx-auto px-6 text-center text-sm">
+        <p>© 2025 Biología Interactiva. Todos los derechos reservados.</p>
+        <p class="mt-2">
+          Síguenos en
+          <a
+            href="https://facebook.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-block mx-2 hover:text-yellow-300"
+            aria-label="Facebook"
+          >
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a
+            href="https://twitter.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-block mx-2 hover:text-yellow-300"
+            aria-label="X/Twitter"
+          >
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a
+            href="https://instagram.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-block mx-2 hover:text-yellow-300"
+            aria-label="Instagram"
+          >
+            <i class="fab fa-instagram"></i>
+          </a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- JS propio -->
+    <script src="script.js"></script>
+  <script type="text/javascript" src="js/script.js"></script>
+</body>
+</html>
